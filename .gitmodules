@@ -5,3 +5,6 @@
 [submodule "Dyn4cast"]
 	path = Dyn4cast
 	url = https://github.com/JobNmadu/Dyn4cast
+[submodule "likertsuite"]
+	path = likertsuite
+	url = https://github.com/JobNmadu/likertsuite
